@@ -1,0 +1,244 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #263746;
+}
+
+header {
+    background-color: #174b78;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #103957;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.welcome,
+.informasi {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s;
+}
+
+.ikon {
+    font-size: 40px;
+}
+
+.menu-card h3 {
+    color: #174b78;
+}
+
+footer {
+    background-color: #174b78;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+buku
+/* Tampilan halaman Data Buku */
+
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px 5px;
+}
+
+button,
+.tombol-reset {
+    display: inline-block;
+    background-color: #174b78;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover,
+.tombol-reset:hover {
+    background-color: #103957;
+}
+
+.tabel-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #174b78;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+
+/* Membuat kartu menu bisa diklik */
+
+.menu-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.menu-link:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.menu-disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+.menu-disabled small {
+    color: #888;
+    font-style: italic;
+}
+
+
+input[type="text"] {
+    padding: 10px;
+    width: 250px;
+    max-width: 90%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px 5px;
+}
+
+
+/* Form tambah buku */
+
+.pesan-error {
+    background-color: #ffe5e5;
+    color: #b42318;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.pesan-sukses {
+    background-color: #d9f7e5;
+    color: #176b3a;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: 90%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* Tombol hapus buku */
+
+.tombol-hapus {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tombol-hapus:hover {
+    background-color: #922b21;
+}
+
+td form {
+    margin: 0;
+}
+
+.tombol-edit {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 7px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.tombol-edit:hover {
+    background-color: #1d4ed8;
+}

@@ -1,0 +1,17 @@
+backup/
+perpustakaan_backup_lama/
+*.json
+*.csv
+*.pdf
+
+tes_koneksi.php
+cek_database.php
+cek_peminjaman.php
+
+.env
+
+.DS_Store
+Thumbs.db
+
+# Jangan unggah konfigurasi database lokal
+koneksi.php
