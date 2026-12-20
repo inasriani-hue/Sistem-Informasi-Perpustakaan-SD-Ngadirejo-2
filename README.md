@@ -1,45 +1,41 @@
-
 # SISTEM INFORMASI PERPUSTAKAAN
 ## SD NEGERI NGADIREJO 2 KOTA KEDIRI
 
-### Deskripsi Proyek
-Sistem Informasi Perpustakaan Berbasis Website merupakan aplikasi yang dikembangkan untuk membantu pengelolaan administrasi perpustakaan sekolah secara digital.
+### 1. Deskripsi Proyek
 
-Aplikasi ini dibuat sebagai proyek UAS mata kuliah Pemrograman Web Dasar.
+Sistem Informasi Perpustakaan Berbasis Website merupakan aplikasi yang dikembangkan untuk membantu pengelolaan administrasi perpustakaan SD Negeri Ngadirejo 2 Kota Kediri secara digital.
 
-### Tujuan
+Aplikasi ini dibuat sebagai proyek Ujian Akhir Semester (UAS) mata kuliah Pemrograman Web Dasar.
+
+### 2. Tujuan
+
 - Mempermudah pengelolaan data buku.
 - Mengelola data anggota perpustakaan.
 - Mencatat transaksi peminjaman dan pengembalian buku.
 - Mencatat kunjungan perpustakaan.
 - Menyediakan laporan data perpustakaan.
 
-### Teknologi yang Digunakan
+### 3. Fitur Aplikasi
+
+1. **Data Buku** – mengelola data buku perpustakaan.
+2. **Data Anggota** – mengelola identitas anggota perpustakaan.
+3. **Peminjaman** – mencatat transaksi peminjaman buku.
+4. **Pengembalian** – mencatat pengembalian buku dan memperbarui stok.
+5. **Kunjungan** – mencatat aktivitas kunjungan siswa ke perpustakaan.
+6. **Laporan Perpustakaan** – menu laporan data perpustakaan.
+
+### 4. Teknologi yang Digunakan
+
 - HTML
 - CSS
 - PHP
-- MySQL
+- MySQL / MariaDB
 - XAMPP
 - Visual Studio Code
 - Git dan GitHub
 
-### Fitur Aplikasi
-1. Dashboard perpustakaan.
-2. Manajemen data buku (tambah, tampil, edit, hapus).
-3. Manajemen data anggota.
-4. Pencatatan peminjaman buku.
-5. Pencatatan pengembalian buku.
-6. Pencatatan kunjungan perpustakaan.
-7. Laporan data buku.
-8. Laporan data anggota.
-9. Laporan peminjaman.
-10. Laporan pengembalian.
-11. Laporan kunjungan.
-12. Pencarian dan filter laporan.
-13. Ekspor laporan ke CSV yang dapat dibuka di Excel.
-14. Cetak laporan dan simpan sebagai PDF.
+### 5. Struktur Folder Proyek
 
-### Struktur Folder
 ```text
 perpustakaan/
 ├── anggota/
@@ -49,38 +45,44 @@ perpustakaan/
 ├── peminjaman/
 ├── pengembalian/
 ├── backup/
+├── backup_data.php
+├── database.sql
 ├── koneksi.php
+├── koneksi.example.php
 ├── index.php
 ├── style.css
-├── backup_data.php
-├── .gitignore
 └── README.md
 ```
 
-### Cara Menjalankan Aplikasi
-1. Instal XAMPP.
+### 6. Cara Menjalankan Aplikasi
+
+1. Instal dan jalankan XAMPP.
 2. Aktifkan Apache dan MySQL.
 3. Buat database dengan nama `perpustakaan_sd`.
-4. Impor struktur dan data awal database melalui phpMyAdmin.
-5. Simpan folder proyek di dalam `htdocs`.
-6. Sesuaikan konfigurasi database pada file `koneksi.php`.
-7. Buka browser dan akses:
+4. Buka phpMyAdmin melalui browser.
+5. Impor file `database.sql` ke database `perpustakaan_sd`.
+6. Pastikan konfigurasi koneksi database pada file `koneksi.php` sudah sesuai.
+7. Simpan folder proyek di dalam direktori `htdocs`.
+8. Buka aplikasi melalui browser:
 
-   `http://localhost:8080/perpustakaan/`
+`http://localhost:8080/perpustakaan/`
 
-### Pengujian
-Pengujian dilakukan melalui localhost dengan memeriksa:
-- Penambahan, pengubahan, dan penghapusan data.
-- Proses peminjaman dan pengembalian buku.
-- Pencatatan kunjungan perpustakaan.
-- Penampilan laporan.
-- Ekspor data CSV dan pencetakan PDF.
+### 7. Database
 
-### Identitas Proyek
-Nama Proyek: Sistem Informasi Perpustakaan Berbasis Website
+Database yang digunakan bernama `perpustakaan_sd`, dengan tabel utama:
 
-Instansi: SD Negeri Ngadirejo 2 Kota Kediri
+- `anggota`
+- `buku`
+- `kunjungan`
+- `peminjaman`
+- `pengembalian`
 
-Mata Kuliah: Pemrograman Web Dasar
+### 8. Identitas Proyek
 
-Tahun: 2026
+**Nama Proyek:** Sistem Informasi Perpustakaan Berbasis Website
+
+**Instansi:** SD Negeri Ngadirejo 2 Kota Kediri
+
+**Mata Kuliah:** Pemrograman Web Dasar
+
+**Jenis Proyek:** Ujian Akhir Semester (UAS)
